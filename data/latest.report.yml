@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:42:54Z
+  collectedAt: 2026-12-02T21:16:56Z
 timeline:
   created: 2026-05-28
   lastCommit: 2026-08-14
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 3660
+  star: 3661
   watcher: 23
   fork: 794
   release: 0
@@ -30,7 +30,7 @@ language:
 totalBytes: 243366
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 0
@@ -38,7 +38,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
     openPR: 3
@@ -46,23 +46,23 @@ recent:
     openIssue: 6
     commit: 0
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
-    openPR: 9
+    openPR: 6
     closedIssue: 0
     openIssue: 9
     commit: 0
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 15
     openPR: 12
-    closedIssue: 32
+    closedIssue: 31
     openIssue: 13
     commit: 23
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 20
     openPR: 12
@@ -70,7 +70,7 @@ recent:
     openIssue: 13
     commit: 49
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 20
     openPR: 12
@@ -86,7 +86,7 @@ total:
   commit: 59
 ---
 path: /home/runner/.x-repo/github.com/Sophomoresty/gemini-web2api
-collectedAt: 2026-12-01T15:42:54Z
+collectedAt: 2026-12-02T21:16:56Z
 loc:
   Python:
     code: 2743
