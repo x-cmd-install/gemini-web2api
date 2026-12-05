@@ -31,7 +31,7 @@ Total: **4,317** lines of code across **17** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,662 · **Forks**: 795 · **Open issues**: 57 · **Contributors**: 16
+- **Stars**: 3,668 · **Forks**: 794 · **Open issues**: 57 · **Contributors**: 16
 
 ## Totals (cumulative)
 
@@ -41,12 +41,12 @@ Total: **4,317** lines of code across **17** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 0 | 3 | 0 | 6 | 0 |
-| 90d | 2026-09-05 | 0 | 0 | 5 | 0 | 8 | 0 |
-| last180d | 2026-06-07 | 0 | 15 | 12 | 27 | 13 | 23 |
-| 360d | 2025-12-09 | 0 | 20 | 12 | 44 | 13 | 49 |
-| last720d | 2024-12-14 | 0 | 20 | 12 | 44 | 13 | 59 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 3 | 0 | 6 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 5 | 0 | 8 | 0 |
+| last180d | 2026-06-08 | 0 | 15 | 12 | 26 | 13 | 23 |
+| 360d | 2025-12-10 | 0 | 20 | 12 | 44 | 13 | 49 |
+| last720d | 2024-12-15 | 0 | 20 | 12 | 44 | 13 | 59 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for gemini-web2api lives in the [x-cmd/install](https://github.
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:50:16Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:18:45Z._
